@@ -1,7 +1,7 @@
 {
   "scope": "Current-best A3 system only; portable, no ACT, no history, no logs",
   "total_files": 627,
-  "total_bytes": 36246435,
+  "total_bytes": 36246762,
   "files": [
     {
       "path": ".gitignore",
@@ -10,8 +10,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6181,
-      "sha256": "687e2849095cd5ccd2f6229d2c4dc3cbf4e5a6dfe8de95dcd7ce513f7694161a"
+      "bytes": 6508,
+      "sha256": "9ea1cf71c968326fceb005a772a6e3e06c9692227acde7f7c99322a4d7868f12"
     },
     {
       "path": "config/env.example.sh",

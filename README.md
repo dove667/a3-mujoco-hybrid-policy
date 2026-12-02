@@ -44,11 +44,12 @@
 
 | 路径 | 内容 |
 |---|---|
-| `src/` | 当前系统的策略／控制模块集合（PYTHONPATH 用），含当前最佳策略与基线 factory |
-| `tests/` | 当前最佳策略的回归单测与公开首帧启动检查 |
+| `src/` | 当前系统的模块集合（**85 个活跃目录**，已删除 164 个从未加载的历史目录）；结构成因与分组导航见 `src/README.md` |
+| `tests/` | **68 个**：当前最佳策略 2 个 + 系统级回归集 66 个，见 `tests/README.md` |
 | `models/` | 当前系统使用的 **14 个权重**（约 30 MB，已去除 ACT） |
+| `config/pythonpath.txt` | 84 个活跃模块的**生效顺序**（同名模块靠顺序解析；换环境按它重建） |
 | `config/models.json` | 配置键 → 权重相对路径 + sha256 |
-| `config/env.example.sh` | 参数化环境变量模板（无硬编码绝对路径） |
+| `config/env.example.sh` | 参数化环境变量模板（按 `pythonpath.txt` 生成 PYTHONPATH，无硬编码绝对路径） |
 | `config/system-contract.json` | 任务／评测／输入契约（从冻结发布提取，已去掉历史结果） |
 | `results/current-best/` | 当前最佳版本的一份配对结果证据 |
 | `MANIFEST.json` | 全仓文件 sha256 与字节数 |
@@ -101,7 +102,7 @@ standard 20 / expanded 60 / bonus 20、双目标盒每盒 10 块、
 ## 起步建议
 
 1. 装好仿真器与模块树，用 `config/env.example.sh` 把权重变量指向本仓库 `models/`。
-2. 把 `src/` 与模块树加入 `PYTHONPATH`，跑 `tests/` 的单测与启动检查，确认策略能加载。
+2. 用 `config/env.example.sh`（它按 `config/pythonpath.txt` 的顺序拼 `PYTHONPATH`）配好模块路径，跑 `tests/` 的 68 个测试，确认 hook 链按预期解析、策略能加载。
 3. 跑一小批 smoke（少量全新种子、两个 factory 对照），确认结果量级与
    `results/current-best/` 可比，再据此校准并发／预算／渲染。
 4. 从「已知弱项」开始改：每次保留假设、配置、代码版本、模型引用、对照与结论，
