@@ -1,9 +1,0 @@
-# 保留源优先级的整包分配
-
-R1最长优先将已知大盒起点换到列3，真实控制器在SELECT等待13步后退出。R2在整包可行解中按原源包索引的字典序优先搜索，尽可能保留原顺序前缀；不按场景ID或种子改变规则。源库存、目标格位与所有观测和接触门限保持原样。
-
-stable_packet_order.py只负责包顺序。stable_packet_operations.py继续调用原入场判定。stable_packet_policy.py在start范围内替换规划器，finally恢复，继承保留源网格版本；control为R1整包候选。
-
-验证包括26项相关检查、6469个两目标段子集枚举、五组排列的完整字典序核对，以及真实模型的25次静态观测调用。静态调用不推进仿真，只检验SELECT是否阻塞及接近动作意图，不能代替闭环。
-
-候选入口stable_packet_policy:make_candidate。四局配置experiments/2026-11-28-stable-source-packet-native4-r1与R1全部四世界配对。当前未采用；完整闭环结果另记progress.md。

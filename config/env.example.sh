@@ -3,8 +3,8 @@
 # No hardcoded absolute paths, no GPU/EGL/disk assumptions from the old server.
 #
 # Usage: source this file after setting REPO to the repository root, or rely on
-# the auto-detection below. Then add your simulator + shared-hybrid-system
-# module tree to PYTHONPATH yourself (see README "External dependencies").
+# the auto-detection below. Then point PYTHONPATH at your simulator and
+# shared-hybrid-system module tree yourself (see README "External dependencies").
 
 export REPO="${REPO:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}"
 
@@ -26,9 +26,16 @@ export A3_WINDOW_TARGET_ANCHOR_WEIGHTS="$REPO/models/window_target_anchor.pt"
 
 export A3_RL_STOCHASTIC=0
 
+# --- Module path: ORDER MATTERS (duplicate module names resolve by order) ---
+# config/pythonpath.txt holds the 84 active module dirs in their effective
+# order; the current-best policy dir goes first, as on the original system.
+export PYTHONPATH="$REPO/src/placement-ledger-continuity-r1"
+while IFS= read -r d; do
+  [ -n "$d" ] && export PYTHONPATH="$PYTHONPATH:$REPO/src/$d"
+done < "$REPO/config/pythonpath.txt"
+
 # --- Set these for YOUR machine; nothing below is a reusable default ---
-# export A3_SIM_DIR=/path/to/a3_dual_arm_sim
-# export PYTHONPATH="$REPO/src:/path/to/shared-hybrid-system/modules:$PYTHONPATH"
+# export PYTHONPATH="$PYTHONPATH:/path/to/shared-hybrid-system/modules:/path/to/a3_dual_arm_sim"
 # export MUJOCO_GL=<your backend>
 # export CUDA_VISIBLE_DEVICES=<your device selection>
 # export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1

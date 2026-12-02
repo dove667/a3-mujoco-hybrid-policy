@@ -1,5 +1,0 @@
-# 公开目标裁剪的匹配计数对照
-
-train_target_crop_count_r2.py使用3254帧单目标监督，相同162005参数CNN比较full/crop×两学习率，各2000步、batch128；按验证两域等权modalMAE再NLL选择。与r1数值等价的固定2×2池化支持确定性CUDA反向。
-
-实验target-crop-count4-r2已闭合，crop改善增强域误差，但真实6块仍数错，未接actor。复算入口checks/audit_target_crop_count4.py，原生图诊断checks/probe_target_crop_count_native.py；只保存四best和selected硬链接，无续训点。
