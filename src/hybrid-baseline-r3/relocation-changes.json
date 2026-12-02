@@ -1,0 +1,11 @@
+{
+  "parent": "hybrid-baseline-r2",
+  "changes": [
+    {
+      "file": "evaluate_two10_column_anchor.py",
+      "before_sha256": "0e838ea411c42e6bd3515483d6092293db027f409b0fea566ae1a26a54ae25e2",
+      "after_sha256": "77441e8ad5f532f934bbb123bebf24d76be94511c7186576e7079cd70d462b0f",
+      "purpose": "Resolve identical frozen source-anchor weights through explicit environment path after relocation."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# 在外层包装安装前关闭目标微调
+
+R1在完整start后restore内部目标微调，但外层SourceViewBridge已经包装control.act，所有权检查因此拒绝，三个候选首动作前退出。原R1组件测试只模拟目标层，没有覆盖完整安装顺序；原始源码、失败日志和三份有效control保留，不计作候选任务失败。
+
+R2仅在隔离进程的start期间暂时将static_refined_policy.TargetRefinementScope构造替换为返回None。这样先不安装目标act包装，再正常安装源观察和高度层；finally检查并恢复原构造。实例的目标scope为None，后续close/reset无需拆内部包装。未修改冻结父级源码，也未改变其余策略。
+
+回归使用真实HighPreinsert→SourceViewBridge→StaticRefined安装链和真实RuleController，只替换昂贵的WholePacket模型初始化。覆盖首个control动作及反向恢复、异常时全局构造恢复；连同原高度/源观察共22项通过。另为三个依赖此模块的实际策略工厂做公开保存输入的first-action检查，分别隔离进程。准备阶段的R1留缝与携物组由新R2计划替代后再启动。

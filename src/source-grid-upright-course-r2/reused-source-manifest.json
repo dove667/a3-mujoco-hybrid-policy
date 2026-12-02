@@ -1,0 +1,9 @@
+{
+  "source": "/data1/zsh/a3-policy-research/src/neural-source-upright-course-r5/neural_same_column_policy.py",
+  "sha256": "74783d1e8d184cfa987d3472887cc6b1e0c19db7e67cb28c26a6c2e8835abcf3",
+  "changes": [
+    "Apply to inferred small capacity10 two-group plans regardless of columns",
+    "Keep all neural weights, confidence/contact and memory thresholds unchanged",
+    "Rename diagnostic event to describe broadened scope"
+  ]
+}

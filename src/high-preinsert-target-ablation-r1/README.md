@@ -1,0 +1,7 @@
+# 源预对准高度与目标微调的交互对照
+
+保留high_preinsert_policy的公开源观察与10mm源对准高度，在start完成后、首个动作之前恢复继承的TargetRefinementScope。模型、抓取验证与其他规则保持相同。start仍输出父级安装事件，随后ablate_public_static_target_refinement事件明确该模块实际已移除。
+
+目标微调原独立配对结果为control8/40、candidate5/40、均0/3通过，因此新源高度版本采用前需要检查这一继承模块是否有益。两个公开组件测试验证真实TargetRefinementScope被恢复且源观察/高度对象保留，连同高度/源观察/目标范围测试共26项通过。
+
+experiments/2026-11-29-high-preinsert-target-ablation6-r1冻结三个已知开发世界，每个重跑两角色，避免将历史动作差异直接归因于移除模块。任务预算小盒6000/大盒12000，basic，prompt统一。该组等待现有自有GPU租约释放后启动；没有改动正在运行的12回合独立验证，也不将开发世界当作泛化测试。

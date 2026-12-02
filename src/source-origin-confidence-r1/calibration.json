@@ -1,0 +1,6 @@
+{
+  "radius_m": 0.003403742790222168,
+  "basis": "two times validation p95 X error, floor1.5mm and cap8mm",
+  "validation_p95_x_mm": 1.701871395111084,
+  "weight_sha256": "6c8c5a39bf073b0d9ddb2c7640370f6526e5c82b80fca1a2fe362ad841abd9d2"
+}

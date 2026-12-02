@@ -1,0 +1,32 @@
+# Logs and process data — never commit
+*.log
+*.log.*
+*.jsonl
+**/frames/
+**/*.jpg
+**/*.jpeg
+**/*.png
+**/*.mp4
+policy-trace.json
+receipt.json
+executed-actions.jsonl
+**/inner-trace/
+
+# ACT checkpoint is NOT part of the current system (1.4 GiB, deliberately excluded)
+step-020000.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+
+# Caches, temp, archives, OS
+__pycache__/
+*.py[cod]
+*.dedup-tmp
+*.tmp
+*.tar
+*.tar.gz
+*.gz
+.DS_Store
+
+# NOTE: models/*.pt (14 small weights, ~30 MB) ARE committed on purpose.
