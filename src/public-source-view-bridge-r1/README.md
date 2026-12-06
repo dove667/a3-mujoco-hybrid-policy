@@ -1,9 +1,0 @@
-# 连接变数量搬运中的公开源观察规划
-
-已知大盒稀疏世界在SELECT13步结束，第一组外侧边缘不可见、confidence=0。复用的VisualForcePolicy仅在not controller.is_2x10时调用SourceViewPlanner；变数量适配使用由RGB容量生成的内部20块配置，因此丢失了这条源观察路径。
-
-public_source_view_bridge.py仅在显式packet控制器的SELECT/SOURCE_OBSERVE补充缺失的source_observation，不更改容量标志、数量计划、抓取或放置。SELECT至少已观察10次，现有规划为空、源信息不足且公开指尖力<=.15N、视觉未报held时，复用现有SourceViewPlanner。相机来自公开机器人状态与既有视觉标定，IK和路径检查使用名义CAD。已有规划（包括已明确invalid的规划）、携物或其他阶段均不接管。
-
-source_view_bridge_policy.py在静态目标精修候选上加入此实例hook，不加入夹持参考R2，便于单独检验源观察。reset/close逆序恢复，采集事件仅保留规划的有效性、视角、理由和公开目标位姿，避免重复保存大型候选列表。
-
-测试使用实际大盒RuleController与原VisualForcePolicy，重现无planner调用且13步UNVERIFIED；注入一个有效规划后实际控制器进入SOURCE_OBSERVE。测试规划是stub，真实IK/FOV、接近后的视觉、物理抓取与全任务成功仍须原生评测证明。源饼干间距沿用原规划器的名义布局，本轮不修改第三方实现。

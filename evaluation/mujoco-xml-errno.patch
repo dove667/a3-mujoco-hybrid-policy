@@ -1,0 +1,23 @@
+--- a/src/user/user_util.cc
++++ b/src/user/user_util.cc
+@@ -1246,9 +1246,9 @@
+   std::vector<T> v;
+   char*          ch = cs;
+
+-  errno = 0;
+-  // reserve worst case
++  // Reserve before starting the parse's errno interval.
+   v.reserve((std::strlen(cs) >> 1) + 1);
++  errno = 0;
+
+   for (;;) {
+     cs = SkipSpace(ch);                      // skip leading spaces
+@@ -1260,6 +1260,8 @@
+     v.push_back(num);
+   }
+
++  const int parse_errno = errno;
+   v.shrink_to_fit();
++  errno = parse_errno;
+   return v;
+ }

@@ -7,7 +7,7 @@ import pytest
 from a3_dual_arm_sim.config import load_config
 from a3_dual_arm_sim.contracts import EpisodeContext
 from a3_dual_arm_sim.paths import resource_root
-from v10_leaves_17e0363838a9.two5_inner.rule_controller import RuleController
+from controllers.two5_inner.rule_controller import RuleController
 
 
 def module():

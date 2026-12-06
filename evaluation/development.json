@@ -1,0 +1,502 @@
+[
+  {
+    "task": "2x5",
+    "group": "standard",
+    "seed": 1011278390
+  },
+  {
+    "task": "2x5",
+    "group": "standard",
+    "seed": 1264403765
+  },
+  {
+    "task": "2x5",
+    "group": "standard",
+    "seed": 1530900517
+  },
+  {
+    "task": "2x5",
+    "group": "standard",
+    "seed": 1696574522
+  },
+  {
+    "task": "2x5",
+    "group": "standard",
+    "seed": 1233530992
+  },
+  {
+    "task": "2x5",
+    "group": "standard",
+    "seed": 1283110181
+  },
+  {
+    "task": "2x5",
+    "group": "standard",
+    "seed": 1948533811
+  },
+  {
+    "task": "2x5",
+    "group": "standard",
+    "seed": 1273210438
+  },
+  {
+    "task": "2x5",
+    "group": "standard",
+    "seed": 1841984118
+  },
+  {
+    "task": "2x5",
+    "group": "standard",
+    "seed": 1719832224
+  },
+  {
+    "task": "2x10",
+    "group": "standard",
+    "seed": 1852945145
+  },
+  {
+    "task": "2x10",
+    "group": "standard",
+    "seed": 1033886994
+  },
+  {
+    "task": "2x10",
+    "group": "standard",
+    "seed": 1989213098
+  },
+  {
+    "task": "2x10",
+    "group": "standard",
+    "seed": 1006290429
+  },
+  {
+    "task": "2x10",
+    "group": "standard",
+    "seed": 1310275206
+  },
+  {
+    "task": "2x10",
+    "group": "standard",
+    "seed": 1648933270
+  },
+  {
+    "task": "2x10",
+    "group": "standard",
+    "seed": 1872169328
+  },
+  {
+    "task": "2x10",
+    "group": "standard",
+    "seed": 1399082579
+  },
+  {
+    "task": "2x10",
+    "group": "standard",
+    "seed": 1013526387
+  },
+  {
+    "task": "2x10",
+    "group": "standard",
+    "seed": 1886313803
+  },
+  {
+    "task": "missing-columns",
+    "group": "expanded",
+    "seed": 1550350235
+  },
+  {
+    "task": "missing-columns",
+    "group": "expanded",
+    "seed": 1334609337
+  },
+  {
+    "task": "missing-columns",
+    "group": "expanded",
+    "seed": 1198580738
+  },
+  {
+    "task": "missing-columns",
+    "group": "expanded",
+    "seed": 1966594218
+  },
+  {
+    "task": "missing-columns",
+    "group": "expanded",
+    "seed": 1797865787
+  },
+  {
+    "task": "2x10-missing-columns",
+    "group": "expanded",
+    "seed": 1424118807
+  },
+  {
+    "task": "2x10-missing-columns",
+    "group": "expanded",
+    "seed": 1275372206
+  },
+  {
+    "task": "2x10-missing-columns",
+    "group": "expanded",
+    "seed": 1977225449
+  },
+  {
+    "task": "2x10-missing-columns",
+    "group": "expanded",
+    "seed": 1533859752
+  },
+  {
+    "task": "2x10-missing-columns",
+    "group": "expanded",
+    "seed": 1129431944
+  },
+  {
+    "task": "partial-gaps",
+    "group": "expanded",
+    "seed": 1019701588
+  },
+  {
+    "task": "partial-gaps",
+    "group": "expanded",
+    "seed": 1221873801
+  },
+  {
+    "task": "partial-gaps",
+    "group": "expanded",
+    "seed": 1632843356
+  },
+  {
+    "task": "partial-gaps",
+    "group": "expanded",
+    "seed": 1084713369
+  },
+  {
+    "task": "partial-gaps",
+    "group": "expanded",
+    "seed": 1849096979
+  },
+  {
+    "task": "2x10-partial-gaps",
+    "group": "expanded",
+    "seed": 1719958297
+  },
+  {
+    "task": "2x10-partial-gaps",
+    "group": "expanded",
+    "seed": 1519225062
+  },
+  {
+    "task": "2x10-partial-gaps",
+    "group": "expanded",
+    "seed": 1424127487
+  },
+  {
+    "task": "2x10-partial-gaps",
+    "group": "expanded",
+    "seed": 1651014268
+  },
+  {
+    "task": "2x10-partial-gaps",
+    "group": "expanded",
+    "seed": 1742726627
+  },
+  {
+    "task": "cross-column",
+    "group": "expanded",
+    "seed": 1906998349
+  },
+  {
+    "task": "cross-column",
+    "group": "expanded",
+    "seed": 1034203915
+  },
+  {
+    "task": "cross-column",
+    "group": "expanded",
+    "seed": 1029105560
+  },
+  {
+    "task": "cross-column",
+    "group": "expanded",
+    "seed": 1659451177
+  },
+  {
+    "task": "cross-column",
+    "group": "expanded",
+    "seed": 1057570148
+  },
+  {
+    "task": "2x10-cross-column",
+    "group": "expanded",
+    "seed": 1854025452
+  },
+  {
+    "task": "2x10-cross-column",
+    "group": "expanded",
+    "seed": 1312801744
+  },
+  {
+    "task": "2x10-cross-column",
+    "group": "expanded",
+    "seed": 1293754323
+  },
+  {
+    "task": "2x10-cross-column",
+    "group": "expanded",
+    "seed": 1982743079
+  },
+  {
+    "task": "2x10-cross-column",
+    "group": "expanded",
+    "seed": 1212979836
+  },
+  {
+    "task": "sparse-exact-ten",
+    "group": "expanded",
+    "seed": 1751064275
+  },
+  {
+    "task": "sparse-exact-ten",
+    "group": "expanded",
+    "seed": 1099317241
+  },
+  {
+    "task": "sparse-exact-ten",
+    "group": "expanded",
+    "seed": 1174629644
+  },
+  {
+    "task": "sparse-exact-ten",
+    "group": "expanded",
+    "seed": 1767170921
+  },
+  {
+    "task": "sparse-exact-ten",
+    "group": "expanded",
+    "seed": 1839575228
+  },
+  {
+    "task": "2x10-sparse-exact-twenty",
+    "group": "expanded",
+    "seed": 1968654672
+  },
+  {
+    "task": "2x10-sparse-exact-twenty",
+    "group": "expanded",
+    "seed": 1167024047
+  },
+  {
+    "task": "2x10-sparse-exact-twenty",
+    "group": "expanded",
+    "seed": 1756018149
+  },
+  {
+    "task": "2x10-sparse-exact-twenty",
+    "group": "expanded",
+    "seed": 1134307244
+  },
+  {
+    "task": "2x10-sparse-exact-twenty",
+    "group": "expanded",
+    "seed": 1254329794
+  },
+  {
+    "task": "tilted",
+    "group": "expanded",
+    "seed": 1388317970
+  },
+  {
+    "task": "tilted",
+    "group": "expanded",
+    "seed": 1920584214
+  },
+  {
+    "task": "tilted",
+    "group": "expanded",
+    "seed": 1667689544
+  },
+  {
+    "task": "tilted",
+    "group": "expanded",
+    "seed": 1185745060
+  },
+  {
+    "task": "tilted",
+    "group": "expanded",
+    "seed": 1035238652
+  },
+  {
+    "task": "2x10-tilted",
+    "group": "expanded",
+    "seed": 1767180938
+  },
+  {
+    "task": "2x10-tilted",
+    "group": "expanded",
+    "seed": 1189950052
+  },
+  {
+    "task": "2x10-tilted",
+    "group": "expanded",
+    "seed": 1342838986
+  },
+  {
+    "task": "2x10-tilted",
+    "group": "expanded",
+    "seed": 1454151888
+  },
+  {
+    "task": "2x10-tilted",
+    "group": "expanded",
+    "seed": 1860586063
+  },
+  {
+    "task": "whole-row-lean",
+    "group": "expanded",
+    "seed": 1072028913
+  },
+  {
+    "task": "whole-row-lean",
+    "group": "expanded",
+    "seed": 1348629705
+  },
+  {
+    "task": "whole-row-lean",
+    "group": "expanded",
+    "seed": 1260122221
+  },
+  {
+    "task": "whole-row-lean",
+    "group": "expanded",
+    "seed": 1413980441
+  },
+  {
+    "task": "whole-row-lean",
+    "group": "expanded",
+    "seed": 1407665367
+  },
+  {
+    "task": "2x10-whole-row-lean",
+    "group": "expanded",
+    "seed": 1768395064
+  },
+  {
+    "task": "2x10-whole-row-lean",
+    "group": "expanded",
+    "seed": 1764163016
+  },
+  {
+    "task": "2x10-whole-row-lean",
+    "group": "expanded",
+    "seed": 1155676644
+  },
+  {
+    "task": "2x10-whole-row-lean",
+    "group": "expanded",
+    "seed": 1008126182
+  },
+  {
+    "task": "2x10-whole-row-lean",
+    "group": "expanded",
+    "seed": 1178681694
+  },
+  {
+    "task": "prefilled",
+    "group": "bonus",
+    "seed": 1398373751
+  },
+  {
+    "task": "prefilled",
+    "group": "bonus",
+    "seed": 1158437607
+  },
+  {
+    "task": "prefilled",
+    "group": "bonus",
+    "seed": 1641543096
+  },
+  {
+    "task": "prefilled",
+    "group": "bonus",
+    "seed": 1304686904
+  },
+  {
+    "task": "prefilled",
+    "group": "bonus",
+    "seed": 1320331364
+  },
+  {
+    "task": "two-boxes",
+    "group": "bonus",
+    "seed": 1221864558
+  },
+  {
+    "task": "two-boxes",
+    "group": "bonus",
+    "seed": 1371606185
+  },
+  {
+    "task": "two-boxes",
+    "group": "bonus",
+    "seed": 1529916483
+  },
+  {
+    "task": "two-boxes",
+    "group": "bonus",
+    "seed": 1220715811
+  },
+  {
+    "task": "two-boxes",
+    "group": "bonus",
+    "seed": 1493690309
+  },
+  {
+    "task": "rotated-target",
+    "group": "bonus",
+    "seed": 1450160139
+  },
+  {
+    "task": "rotated-target",
+    "group": "bonus",
+    "seed": 1426801689
+  },
+  {
+    "task": "rotated-target",
+    "group": "bonus",
+    "seed": 1869679487
+  },
+  {
+    "task": "rotated-target",
+    "group": "bonus",
+    "seed": 1163672728
+  },
+  {
+    "task": "rotated-target",
+    "group": "bonus",
+    "seed": 1104735180
+  },
+  {
+    "task": "variable-prefill",
+    "group": "bonus",
+    "seed": 1595662094
+  },
+  {
+    "task": "variable-prefill",
+    "group": "bonus",
+    "seed": 1334795357
+  },
+  {
+    "task": "variable-prefill",
+    "group": "bonus",
+    "seed": 1329818218
+  },
+  {
+    "task": "variable-prefill",
+    "group": "bonus",
+    "seed": 1860788887
+  },
+  {
+    "task": "variable-prefill",
+    "group": "bonus",
+    "seed": 1332350783
+  }
+]

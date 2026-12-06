@@ -1,7 +1,0 @@
-# 主占位reader构造修复
-
-R1的占位reader由父类__init__创建，reset阶段的constructor hook只覆盖后续实例，未替换主占位预测。已有闭环原始概率与旧R4逐值相同，部分后续reader确实使用新模型；该批属于部分接入，不作为完整替换收益证据。
-
-R2在继承构造结束后明确将self.occupancy_reader换为CountedSlotReader，保留R1精确checkpoint匹配的后续reader作用域。主reader与后续reader分别记录真实调用次数。真实继承构造、reset后保留和后续reader的公开RGB预测已验证。
-
-实际闭环为experiments/2026-11-28-local-source-factorial16-r3。R2执行目录在启动检查时因旧mock模块缓存污染真实构造测试而退出，未执行原生回合；R3改为将真实构造检查放到新进程，141项单元检查及1项真实构造/reset检查分别通过。算法源码不变。全部16局仍保留相同开发条件与完整12000步预算，尚未采用。

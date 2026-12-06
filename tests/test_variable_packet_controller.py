@@ -1,4 +1,4 @@
-"""Exercise explicit variable packet requests and poses on real legacy controllers."""
+"""Exercise explicit variable packet requests and poses on active source controllers."""
 
 import copy
 import importlib
@@ -12,10 +12,10 @@ from variable_target_fill_plan import plan_fill_operations
 
 
 @pytest.fixture(
-    params=["two5_inner.rule_controller", "two5_source1.legacy.rule_controller"]
+    params=["two5_inner.rule_controller", "two5_source1.geometry.rule_controller"]
 )
 def controller(request):
-    module = importlib.import_module("v10_leaves_17e0363838a9." + request.param)
+    module = importlib.import_module("controllers." + request.param)
     control = module.RuleController(
         load_config(resource_root() / "configs/cookie_batch.yaml")
     )

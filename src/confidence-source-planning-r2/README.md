@@ -1,7 +1,0 @@
-# Confidence source planning lifecycle R2
-
-R1首次执行发现父类reset调用close，恢复了原选择器，导致原生没有产生confidence决策事件。R1代码与8局保留，不用于方法有效性结论。
-
-R2在start调用父类之前重新安装selector。纯规划与阈值策略复用R1，模型不变。checks/test_confidence_policy_lifecycle.py使用真实适配器和会在reset中close的最小父类复现故障：R1失败，R2通过，并检查关闭后恢复原选择器。
-
-入口confidence_source_policy_r2:make_control/make_candidate。experiments/2026-11-28-confidence-source-native8-r2与R1相同四个已知开发条件、完整12000步。checks/audit_confidence_source_native8_r2.py要求候选恰有一次初始决策，按原始RGB概率重算所有组，之后才解释完整端点和过程。

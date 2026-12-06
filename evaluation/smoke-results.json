@@ -1,0 +1,35 @@
+{
+  "policy_source_revision": "2d78f16e1024dc018909639627873d5a76e4ab21",
+  "simulator_revision": "2c36be484fe4f3eb5abc1c73c03597a887ef68fd",
+  "offscreen_samples": 0,
+  "episodes": [
+    {
+      "task": "2x5",
+      "seed": 1011278390,
+      "steps": 426,
+      "score": 10,
+      "max_score": 10,
+      "success": true,
+      "action_sha256": "0c5c309b742a2b2addac338352370c793d3b44f2eb29c16aa185fb9333c1d356",
+      "initial_rgb_sha256": {
+        "front": "efd5041a0d89eff7dc11d12841d8559958d740c9bb4153e2d4635ae8ac33163b",
+        "left_wrist": "bc4f120410998f56919d885b2758a0b3576bdd563fc21d7c411cd30ba55a3623",
+        "right_wrist": "285fd75edfe63a818cd67f1dc6153f27325d36581845938630adfbb122107275"
+      }
+    },
+    {
+      "task": "sparse-exact-ten",
+      "seed": 1646384188,
+      "steps": 874,
+      "score": 10,
+      "max_score": 10,
+      "success": true,
+      "action_sha256": "012b789ae9fcd192d9d5401f844063a15a201608779caf6e8d51c69017cf9d4f",
+      "initial_rgb_sha256": {
+        "front": "1e3ae054c43d14d7b0e87d0b5c298910c07f951ccf5a41940b066987c1e0a425",
+        "left_wrist": "3ebd2431d7fb418d6f5c39e66fcb235dc157c5b9cfdf88a2428db86ae3bdc213",
+        "right_wrist": "285fd75edfe63a818cd67f1dc6153f27325d36581845938630adfbb122107275"
+      }
+    }
+  ]
+}
