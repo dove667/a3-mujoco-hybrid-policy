@@ -67,6 +67,10 @@ python evaluation/run.py --simulator "$SIM" \
 python evaluation/run.py --simulator "$SIM" \
   --case sparse-exact-ten 1646384188 --output runs/sparse
 
+# 曾因搬运停滞人工终止的回归场景。
+python evaluation/run.py --simulator "$SIM" \
+  --case 2x10-partial-gaps 1848865458 --output runs/transport-stall
+
 # 固定开发集，包含 18 类场景，每例使用登记的 seed。
 python evaluation/run.py --simulator "$SIM" --workers 1 \
   --roster evaluation/development.json --output runs/development
@@ -84,4 +88,4 @@ python evaluation/run.py --simulator "$SIM" --workers 1 \
 
 运行 `python -m pytest -q` 可检查公开观测、相机采样、目标位姿、变长取料和双盒切换逻辑。
 
-仓库复现冻结权重的推理与评测。原全量结果应注明使用的策略提交、模型校验、仿真器和种子名单。对外报告泛化通过率时，应使用预先登记、与开发和训练隔离的种子，并同时报告技术错误。当前版本没有完整的正式留出试验结果。
+仓库复现冻结权重的推理与评测。全量结果应注明使用的策略版本、模型校验、仿真器和种子名单。报告泛化通过率时，使用预先登记、与训练和开发隔离的种子，并同时报告技术错误及人工终止。因失败调试而使用过的场景，包括种子 `1848865458`，用于后续回归测试。

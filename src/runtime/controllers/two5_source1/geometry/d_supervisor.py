@@ -4,6 +4,10 @@ import copy
 import numpy as np
 from controllers.two5_source1.geometry.path_feasibility import PathFeasibility, _rz
 
+TRANSPORT_STALL_STEPS = 35
+TRANSPORT_POSITION_PROGRESS_M = 0.0005
+TRANSPORT_ROTATION_PROGRESS_RAD = 0.015
+
 def _opening(gap):
     return float(np.clip((float(gap) - 0.0053616) / 0.085, 0.0, 1.0))
 
@@ -22,6 +26,7 @@ class DSupervisor:
         self._d_release_goal = None
         self._d_pressure = []
         self._d_batch = None
+        self._d_transport_progress = None
 
     @property
     def public_evidence(self):
@@ -177,6 +182,30 @@ class DSupervisor:
         asymmetric = max(touch) > 12.0 and max(touch) > 3 * max(min(touch), 0.1)
         return bool(high and stalled and asymmetric)
 
+    def _d_transport_stalled(self, obs):
+        if self.stage != 'TRANSPORT':
+            self._d_transport_progress = None
+            return False
+
+        position, rotation = self._snapshot_pose(obs)
+        reference = self._d_transport_progress
+        if reference is not None and reference[0] == self.batch_index:
+            _, start, previous_position, previous_rotation = reference
+            cosine = (np.trace(previous_rotation.T @ rotation) - 1.0) / 2.0
+            angle = float(np.arccos(np.clip(cosine, -1.0, 1.0)))
+            if (
+                np.linalg.norm(position - previous_position) < TRANSPORT_POSITION_PROGRESS_M
+                and angle < TRANSPORT_ROTATION_PROGRESS_RAD
+            ):
+                return self.total_steps - start >= TRANSPORT_STALL_STEPS
+
+        # Keeping this reference outside the stage counters prevents a retry
+        # that re-enters TRANSPORT from resetting the no-progress window.
+        self._d_transport_progress = (
+            self.batch_index, self.total_steps, position.copy(), rotation.copy(),
+        )
+        return False
+
     def act(self, obs, scene):
         self._obs, self._scene = (obs, scene)
         if self._d_batch != self.batch_index:
@@ -200,6 +229,16 @@ class DSupervisor:
                 self._d_view_pending = False
                 self._d_observed.add(self.batch_index)
                 self._advance('PREPLACE_OBSERVE')
+        if self._d_transport_stalled(obs):
+            reason = 'target transport stalled without measured translation or rotation'
+            self.total_steps += 1
+            self.phase_steps += 1
+            self._d_view_pending = self._d_view_active = False
+            self._start_source_recovery(reason, carrying=True)
+            if self.stage == 'TRANSPORT':
+                self._d_view_pending = False
+                self._finish_unknown(reason + '; no verified recovery path')
+            return self._hold()
         before = self.stage
         if before == 'OPEN' and self._d_release_goal is not None:
             self._release_goal = self._d_release_goal
